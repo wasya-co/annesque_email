@@ -49,10 +49,10 @@ GIT
 
 GIT
   remote: https://github.com/wasya-co/wco_models.git
-  revision: 5f9a8e220e4ea3a5b4ce11a1df1576dd5c28418b
+  revision: b67e23fa17e139bd0165cf01abe087fdd0f99503
   branch: 3.5.1
   specs:
-    wco_models (3.5.0.18)
+    wco_models (3.5.0.20)
       aws-sdk-s3
       business_time
       cancancan (~> 3.5.0)
