@@ -24,3 +24,7 @@
   You may need to change mysql db:
 
     ALTER TABLE spam_checks MODIFY description VARCHAR(500);
+
+= Use =
+   dc logs -f --tail=0 app
+
