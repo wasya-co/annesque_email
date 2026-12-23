@@ -15,7 +15,7 @@
 
     = csrf_meta_tags
     = csp_meta_tag
-  %body
+  %body{ class: [ cookies[:theme] ] }
 
     = render '/wco/application/alerts_notices' if notice || alert
 
